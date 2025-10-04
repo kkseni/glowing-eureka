@@ -1,44 +1,102 @@
-.header {
-  padding: 20px 0;
-}
-.nav {
-  display: flex;
-  justify-content: space-between;
-}
-.nav-logo {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-}
-.nav-list {
+/* #region header */
+.main-header .container {
   display: flex;
   align-items: center;
-  justify-content: flex-end;
-  gap: 40px;
+  gap: 73px;
 }
-.nav-link {
-  position: relative;
+
+.navigation {
+  display: flex;
+  gap: 237px;
+  align-items: center;
+}
+
+.main-header-logo {
+  font-weight: 700;
+  font-size: 30px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  /* line-height: 28px; */
+  line-height: 0.93333;
+  color: #173a56;
+}
+
+.main-header-list {
+  display: flex;
+  column-gap: 30px;
+  align-items: center;
+}
+
+.main-header-item {}
+
+.main-header-link {
+  font-weight: 400;
+  font-size: 16px;
+  padding-bottom: 26px;
+  padding-top: 26px;
   display: block;
-  font-weight: 500;
-  letter-spacing: 0.02em;
-  transition: 200ms ease-in;
+  /* line-height: 28px; */
+  line-height: 1.75;
+  color: #22343d;
 }
-.nav-link:hover,
-.nav-link:focus {
-  color: #747bff;
+
+.current {
+  font-weight: 600;
 }
-.nav-link::after {
-  content: '';
-  position: absolute;
-  bottom: 0;
-  left: 50%;
-  transform: translateX(-50%) translateY(100%);
-  width: 110%;
-  height: 4px;
+
+.main-header-list-btn {
+  display: flex;
+  gap: 21px;
+}
+
+.main-header-item-btn {}
+
+.main-header-btn {
+  font-weight: 600;
+  font-size: 16px;
+  text-align: center;
+  height: 42px;
   border-radius: 4px;
-  transform-origin: center;
-  animation: stretch 400ms cubic-bezier(0.68, -0.55, 0.27, 1.55) 200ms both;
 }
-.nav-link.active::after {
-  background: #747bff;
+
+/* .main-header-btn:hover,.main-header-btn:focus{
+    background-color: #008080;
+} */
+.sign-in {
+  color: #173a56;
+  width: 105px;
+  border: 1px solid #bcd0e5;
+  background: #fff;
+  box-shadow: 2px 2px 2px 2px #d0d3d3;
 }
+
+.sign-in:hover,
+.sign-in:focus,
+.hero-watch:hover,
+.hero-watch:focus {
+  background-color: #008080;
+  color: #fff;
+  box-shadow: 8px 5px 5px 3px #b6b9b9;
+  border: none;
+}
+
+.sign-up {
+  color: #fff;
+  width: 113px;
+  background: #02897a;
+  box-shadow: 2px 2px 2px 2px #d0d3d3;
+}
+
+.sign-up:hover,
+.sign-up:focus,
+.hero-get:hover,
+.hero-get:focus {
+  background-color: #fff;
+  color: #008080;
+
+  box-shadow: 8px 5px 5px 3px #b6b9b9;
+  border: 1px solid #bcd0e5;
+}
+
+/* #endregion header*/
